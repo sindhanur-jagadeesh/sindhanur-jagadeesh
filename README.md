@@ -1,7 +1,7 @@
 
 Hi, I'm Sindhanur Jagadeesh 👋
 
-Software Engineering | Backend Development | Full-Stack | AI Engineering**
+Software Engineering | Backend Development | Full-Stack | AI Engineering
 
 Final-year Computer Science and Engineering undergraduate at KL University,
 graduating in 2027. I enjoy building reliable backend services, real-time
